@@ -8,6 +8,7 @@ KARA MART is a full-stack e-commerce application built with React, Vite, Node.js
 - `backend/` - Express API, MongoDB models/controllers, authentication and uploads
 - `api/index.js` - Vercel serverless entry for the Express app
 - `vercel.json` - One-project frontend/static and serverless API routing
+- `package.json` - Root backend dependencies and frontend production build command
 
 ## Local development
 
