@@ -91,7 +91,7 @@ exports.loginUser = async (req, res) => {
 
     const user = await User.findOne({
       email: email.toLowerCase().trim()
-    }).select('+password');
+    }).select('fullName email phone role password');
 
     if (!user) {
       return res.status(401).json({
