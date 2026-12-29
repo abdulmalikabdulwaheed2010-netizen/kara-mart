@@ -38,6 +38,7 @@ function Dashboard() {
 
       setStats({
         totalProducts:
+          productData.overview?.totalProducts ??
           productData.totalProducts ??
           productData.stats?.totalProducts ?? 0,
 
