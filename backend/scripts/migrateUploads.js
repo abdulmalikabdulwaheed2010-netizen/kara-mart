@@ -7,11 +7,15 @@ const cloudinary = require('../config/cloudinary');
 const Product = require('../models/Product');
 
 const migrateUploads = async () => {
-  if (
-    !process.env.CLOUDINARY_CLOUD_NAME ||
-    !process.env.CLOUDINARY_API_KEY ||
-    !process.env.CLOUDINARY_API_SECRET
-  ) {
+  const cloudinaryConfigured =
+    process.env.CLOUDINARY_URL ||
+    (
+      process.env.CLOUDINARY_CLOUD_NAME &&
+      process.env.CLOUDINARY_API_KEY &&
+      process.env.CLOUDINARY_API_SECRET
+    );
+
+  if (!cloudinaryConfigured) {
     throw new Error('Cloudinary environment variables are required');
   }
 

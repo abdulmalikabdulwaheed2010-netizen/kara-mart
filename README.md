@@ -32,6 +32,7 @@ Backend:
 - `CLOUDINARY_CLOUD_NAME` - Cloudinary cloud name
 - `CLOUDINARY_API_KEY` - Cloudinary API key
 - `CLOUDINARY_API_SECRET` - Cloudinary API secret
+- `CLOUDINARY_URL` - optional single Cloudinary API environment variable containing cloud name, API key and API secret
 
 Frontend:
 
